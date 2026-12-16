@@ -1,7 +1,5 @@
 # Arduino-Based Neck Posture Monitor
 
-# Arduino-Based Neck Posture Monitor
-
 Built by [YinPvrat](https://github.com/YinPvrat) and [MatisChinchotipun](https://github.com/MatisChinchotipun) · March to May 2026
 
 We built this monitor with an Arduino Uno and an MPU-6050 motion sensor. We wanted to ignore quick glances down, so we set a two-second timer. If you keep your head tilted forward that long, the motor vibrates for one second.
